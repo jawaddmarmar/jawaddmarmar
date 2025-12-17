@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Jawad 👋
 
-<!--
-**jawaddmarmar/jawaddmarmar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science student  
+💻 Web Developer  
+🤖 AI & Machine Learning enthusiast  
 
-Here are some ideas to get you started:
+I’m currently building a strong foundation in **software development** while actively exploring **artificial intelligence and machine learning**.  
+My journey started with web technologies and has recently expanded into ML, where I’m focused on understanding the core concepts and applying them through practice.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 What I’m Learning
+- Python (data structures, OOP, NumPy)
+- Machine Learning fundamentals (supervised & unsupervised learning)
+- JavaScript, HTML, CSS
+- Computer Architecture & Web Architecture
+
+## 🛠️ Skills & Tools
+- **Languages:** Python, JavaScript
+- **Web:** HTML, CSS
+- **AI / ML:** NumPy, basic ML algorithms
+- **Tools:** Git, GitHub, VS Code
+
+## 🚀 Goals
+- Build real-world AI & ML projects
+- Combine web development with AI-powered features
+- Grow into an AI Engineer role
+- Contribute to open-source projects
+
+## 🌱 Mindset
+I believe AI is a tool that amplifies human creativity and productivity.  
+Learning how to use it correctly is just as important as learning how to code.
